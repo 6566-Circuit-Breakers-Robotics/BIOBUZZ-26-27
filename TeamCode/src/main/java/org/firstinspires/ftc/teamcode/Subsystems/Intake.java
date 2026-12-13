@@ -12,6 +12,8 @@ public class Intake {
     public void inIn(double power) {
         motor.setPower(power);
     }
+
+    public void inNo(double power){ motor.setPower(power);}
     public void inOut(double power) {
         motor.setPower(-power);
     }
